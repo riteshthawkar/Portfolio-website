@@ -1,5 +1,7 @@
 "use client"
 
+import Link from "next/link"
+import { usePathname } from "next/navigation"
 import {
   ChevronDown,
   Github,
@@ -20,11 +22,12 @@ import {
 } from "./ui/dropdown-menu"
 
 const links = [
-  { label: "About", href: "#about" },
-  { label: "Research", href: "#focus" },
-  { label: "Publications", href: "#publications" },
-  { label: "Work", href: "#projects" },
-  { label: "Experience", href: "#experience" },
+  { label: "About", href: "/#about" },
+  { label: "Research", href: "/#focus" },
+  { label: "Publications", href: "/#publications" },
+  { label: "Work", href: "/#projects" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Blog", href: "/blog" },
 ]
 
 const connectionLinks = [
@@ -56,26 +59,36 @@ const connectionLinks = [
 ]
 
 export function Nav() {
+  const pathname = usePathname()
+  const isBlog = pathname?.startsWith("/blog") ?? false
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 bg-background/80 px-4 backdrop-blur-xl sm:px-6">
       <nav className="mx-auto flex h-16 max-w-4xl items-center justify-between" aria-label="Primary navigation">
-        <a
-          href="#about"
+        <Link
+          href="/#about"
           className="font-display text-base font-semibold text-foreground transition-colors hover:text-brand"
         >
           {profile.person.initials}.
-        </a>
+        </Link>
 
         <div className="hidden items-center gap-6 md:flex">
-          {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-            >
-              {link.label}
-            </a>
-          ))}
+          {links.map((link) => {
+            const active = link.href === "/blog" && isBlog
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={
+                  active
+                    ? "text-sm font-semibold text-brand transition-colors"
+                    : "text-sm text-muted-foreground transition-colors hover:text-foreground"
+                }
+              >
+                {link.label}
+              </Link>
+            )
+          })}
         </div>
 
         <div className="flex items-center gap-1">
@@ -128,15 +141,15 @@ export function Nav() {
             >
               {links.map((link) => (
                 <DropdownMenuItem key={link.href} asChild className="px-3 py-2.5">
-                  <a href={link.href} className="w-full text-muted-foreground hover:text-foreground">
+                  <Link href={link.href} className="w-full text-muted-foreground hover:text-foreground">
                     {link.label}
-                  </a>
+                  </Link>
                 </DropdownMenuItem>
               ))}
               <DropdownMenuItem asChild className="px-3 py-2.5 sm:hidden">
-                <a href="#contact" className="w-full text-brand">
+                <Link href="/#contact" className="w-full text-brand">
                   Connect
-                </a>
+                </Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>

@@ -1,5 +1,6 @@
-import { ArrowUpRight, Download, MapPin } from "lucide-react"
+import { ArrowUpRight, BookOpen, Download, MapPin } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 import { profile } from "@/lib/profile"
 import doodleAvatar from "@/public/images/doodle-avatar.png"
@@ -74,6 +75,13 @@ export function Hero() {
                 View publications
                 <ArrowUpRight className="h-4 w-4" />
               </a>
+              <Link
+                href="/blog"
+                className="inline-flex items-center gap-2 border border-border px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-brand hover:text-brand"
+              >
+                <BookOpen className="h-4 w-4" />
+                Read blog
+              </Link>
             </div>
           </div>
 

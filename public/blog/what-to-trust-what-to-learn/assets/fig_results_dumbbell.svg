@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 635" width="800" height="635" role="img">
+  <rect width="800" height="635" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="fog" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="paper" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="quarter" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECF5F0"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="half" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#E2F0EB"/>
+      <rect x="0" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="deep" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#144736"/>
+      <rect x="1" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="soft" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay_light" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="ash" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECEEE8"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8C948B" shape-rendering="crispEdges"/>
+    </pattern>
+    <marker id="arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#144736"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#A83E1B"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#2B3731"/>
+    </marker>
+  </defs>
+  <text x="0" y="18" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#144736" letter-spacing="0.7">FIGURE 4 · ELEVEN-BENCHMARK EVALUATION (TABLE 1 &amp; TABLE 2)</text>
+  <text x="0" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#111B17">Qwen3.5-9B gains +3.03 pts on average, led by CV-Bench</text>
+  <text x="0" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="500" fill="#2B3731">Base model (hollow circle) vs. Grounded Learning Curriculum (filled forest green, 3-seed mean). Higher is better.</text>
+  <circle cx="7" cy="96" r="5" fill="#FFFFFF" stroke="#2B3731" stroke-width="2"/>
+  <text x="19" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111B17">Base Qwen3.5-9B</text>
+  <rect x="150" y="92" width="26" height="7" fill="url(#half)"/>
+  <circle cx="180" cy="96" r="5.5" fill="#144736"/>
+  <text x="193" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#144736">Grounded Curriculum (Ours)</text>
+  <line x1="132.0" y1="118" x2="132.0" y2="465" stroke="#E2E4D9" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="132.0" y="482" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">50%</text>
+  <line x1="241.8" y1="118" x2="241.8" y2="465" stroke="#E2E4D9" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="241.8" y="482" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">60%</text>
+  <line x1="351.6" y1="118" x2="351.6" y2="465" stroke="#E2E4D9" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="351.6" y="482" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">70%</text>
+  <line x1="461.3" y1="118" x2="461.3" y2="465" stroke="#E2E4D9" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="461.3" y="482" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">80%</text>
+  <line x1="571.1" y1="118" x2="571.1" y2="465" stroke="#E2E4D9" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="571.1" y="482" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">90%</text>
+  <rect x="0" y="122" width="800" height="30" fill="#E2F0EB" fill-opacity="0.8"/>
+  <line x1="132" y1="137" x2="626" y2="137" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">CV-Bench</text>
+  <rect x="529.0" y="133.5" width="53.2" height="7" fill="url(#half)"/>
+  <circle cx="529.0" cy="137" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="582.2" cy="137" r="5.2" fill="#144736"/>
+  <text x="710" y="141" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">86.2 → <tspan font-weight="700" fill="#111B17">91.0</tspan></text>
+  <text x="796" y="141" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+4.85</text>
+  <rect x="0" y="153" width="800" height="30" fill="#E2F0EB" fill-opacity="0.8"/>
+  <line x1="132" y1="168" x2="626" y2="168" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">MMBench</text>
+  <rect x="499.9" y="164.5" width="52.7" height="7" fill="url(#half)"/>
+  <circle cx="499.9" cy="168" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="552.6" cy="168" r="5.2" fill="#144736"/>
+  <text x="710" y="172" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">83.5 → <tspan font-weight="700" fill="#111B17">88.3</tspan></text>
+  <text x="796" y="172" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+4.80</text>
+  <line x1="132" y1="199" x2="626" y2="199" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">MathVista</text>
+  <rect x="173.7" y="195.5" width="45.3" height="7" fill="url(#half)"/>
+  <circle cx="173.7" cy="199" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="219.1" cy="199" r="5.2" fill="#144736"/>
+  <text x="710" y="203" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">53.8 → <tspan font-weight="700" fill="#111B17">57.9</tspan></text>
+  <text x="796" y="203" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+4.13</text>
+  <line x1="132" y1="230" x2="626" y2="230" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">MMMU</text>
+  <rect x="286.9" y="226.5" width="37.4" height="7" fill="url(#half)"/>
+  <circle cx="286.9" cy="230" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="324.3" cy="230" r="5.2" fill="#144736"/>
+  <text x="710" y="234" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">64.1 → <tspan font-weight="700" fill="#111B17">67.5</tspan></text>
+  <text x="796" y="234" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+3.41</text>
+  <line x1="132" y1="261" x2="626" y2="261" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">MMStar</text>
+  <rect x="361.1" y="257.5" width="35.1" height="7" fill="url(#half)"/>
+  <circle cx="361.1" cy="261" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="396.2" cy="261" r="5.2" fill="#144736"/>
+  <text x="710" y="265" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">70.9 → <tspan font-weight="700" fill="#111B17">74.1</tspan></text>
+  <text x="796" y="265" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+3.20</text>
+  <line x1="132" y1="292" x2="626" y2="292" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">HallusionBench</text>
+  <rect x="374.9" y="288.5" width="34.7" height="7" fill="url(#half)"/>
+  <circle cx="374.9" cy="292" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="409.6" cy="292" r="5.2" fill="#144736"/>
+  <text x="710" y="296" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">72.1 → <tspan font-weight="700" fill="#111B17">75.3</tspan></text>
+  <text x="796" y="296" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+3.16</text>
+  <line x1="132" y1="323" x2="626" y2="323" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="327" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">RealWorldQA</text>
+  <rect x="412.6" y="319.5" width="31.9" height="7" fill="url(#half)"/>
+  <circle cx="412.6" cy="323" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="444.5" cy="323" r="5.2" fill="#144736"/>
+  <text x="710" y="327" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">75.6 → <tspan font-weight="700" fill="#111B17">78.5</tspan></text>
+  <text x="796" y="327" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+2.91</text>
+  <line x1="132" y1="354" x2="626" y2="354" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">AI2D</text>
+  <rect x="520.2" y="350.5" width="29.1" height="7" fill="url(#half)"/>
+  <circle cx="520.2" cy="354" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="549.3" cy="354" r="5.2" fill="#144736"/>
+  <text x="710" y="358" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">85.4 → <tspan font-weight="700" fill="#111B17">88.0</tspan></text>
+  <text x="796" y="358" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+2.65</text>
+  <line x1="132" y1="385" x2="626" y2="385" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="389" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">A-OKVQA</text>
+  <rect x="291.2" y="381.5" width="24.0" height="7" fill="url(#half)"/>
+  <circle cx="291.2" cy="385" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="315.2" cy="385" r="5.2" fill="#144736"/>
+  <text x="710" y="389" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">64.5 → <tspan font-weight="700" fill="#111B17">66.7</tspan></text>
+  <text x="796" y="389" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+2.19</text>
+  <line x1="132" y1="416" x2="626" y2="416" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">POPE</text>
+  <rect x="563.2" y="412.5" width="17.6" height="7" fill="url(#half)"/>
+  <circle cx="563.2" cy="416" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="580.8" cy="416" r="5.2" fill="#144736"/>
+  <text x="710" y="420" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">89.3 → <tspan font-weight="700" fill="#111B17">90.9</tspan></text>
+  <text x="796" y="420" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#144736">+1.60</text>
+  <rect x="0" y="432" width="800" height="30" fill="#FCE9DD" fill-opacity="0.8"/>
+  <line x1="132" y1="447" x2="626" y2="447" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="4" y="451" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111B17">ChartQA</text>
+  <rect x="528.5" y="443.5" width="4.4" height="7" fill="url(#clay_light)"/>
+  <circle cx="528.5" cy="447" r="4.6" fill="#FFFFFF" stroke="#2B3731" stroke-width="1.8"/>
+  <circle cx="532.9" cy="447" r="5.2" fill="#A83E1B"/>
+  <text x="710" y="451" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="600" fill="#2B3731">86.1 → <tspan font-weight="700" fill="#111B17">86.5</tspan></text>
+  <text x="796" y="451" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#A83E1B">+0.40</text>
+  <text x="518.7" y="451" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#A83E1B">out of spatial grammar →</text>
+  <line x1="0" y1="496" x2="800" y2="496" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="0" y="518" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="700" fill="#144736" letter-spacing="0.5">CONSISTENT AVERAGE GAIN ACROSS ALL SIX MODELS &amp; FOUR LMM FAMILIES</text>
+  <rect x="0.0" y="528" width="126" height="82" fill="#ECF5F0" stroke="#144736" stroke-width="1.2"/>
+  <text x="10.0" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">Qwen3.5-9B</text>
+  <text x="10.0" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+3.03</text>
+  <text x="117.0" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">11 bench</text>
+  <rect x="10.0" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="10.0" y="582" width="76" height="15" fill="url(#deep)"/>
+  <rect x="134.8" y="528" width="126" height="82" fill="#FAFAF8" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="144.8" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">Qwen2.5-VL-7B</text>
+  <text x="144.8" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+2.88</text>
+  <text x="251.8" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">11 bench</text>
+  <rect x="144.8" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="144.8" y="582" width="72" height="15" fill="url(#half)"/>
+  <rect x="269.6" y="528" width="126" height="82" fill="#FAFAF8" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="279.6" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">Qwen3-VL-8B</text>
+  <text x="279.6" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+2.60</text>
+  <text x="386.6" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">11 bench</text>
+  <rect x="279.6" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="279.6" y="582" width="65" height="15" fill="url(#half)"/>
+  <rect x="404.4" y="528" width="126" height="82" fill="#FAFAF8" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="414.4" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">InternVL3.5-8B</text>
+  <text x="414.4" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+2.97</text>
+  <text x="521.4" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">7 bench</text>
+  <rect x="414.4" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="414.4" y="582" width="74" height="15" fill="url(#half)"/>
+  <rect x="539.2" y="528" width="126" height="82" fill="#FAFAF8" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="549.2" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">LLaVA-OV-7B</text>
+  <text x="549.2" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+3.83</text>
+  <text x="656.2" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">7 bench</text>
+  <rect x="549.2" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="549.2" y="582" width="96" height="15" fill="url(#half)"/>
+  <rect x="674.0" y="528" width="126" height="82" fill="#FAFAF8" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="684.0" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111B17">Gemma3-12B-IT</text>
+  <text x="684.0" y="570" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15.5" font-weight="700" fill="#144736">+3.76</text>
+  <text x="791.0" y="569" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#2B3731">7 bench</text>
+  <rect x="684.0" y="582" width="106" height="15" fill="#E6E9E2"/>
+  <rect x="684.0" y="582" width="94" height="15" fill="url(#half)"/>
+  <text x="0" y="624" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3F4B45">Deterministic parsers, no model judge, 8,000 Solver updates. Qwen family: 3-seed mean. Additional families: single seed.</text>
+</svg>

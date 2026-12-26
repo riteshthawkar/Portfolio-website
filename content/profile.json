@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-09-18",
+  "lastUpdated": "2026-12-26",
   "person": {
     "name": "Ritesh Thawkar",
     "initials": "RT",
@@ -243,6 +243,49 @@
   ],
   "publications": [
     {
+      "id": "arxiv-2612.29446",
+      "tag": "ICLR 2027",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "authors": "Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar, Salman Khan, Fahad Shahbaz Khan, Jorma Laaksonen, Rao Muhammad Anwer",
+      "type": "Conference",
+      "status": "Accepted",
+      "link": "https://arxiv.org/abs/2612.29446",
+      "linkLabel": "View Paper",
+      "resources": [
+        {
+          "label": "Blog",
+          "href": "https://riteshthawkar.github.io/Portfolio-website/blog/what-to-trust-what-to-learn/"
+        },
+        {
+          "label": "Project",
+          "href": "https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum"
+        },
+        {
+          "label": "Models",
+          "href": "https://huggingface.co/Ritesh-hf/Grounded-Self-Evolving-Curriculum"
+        }
+      ],
+      "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer is treated as a self-defined golden label. This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific question-answer labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80). The same curriculum improves Qwen2.5-VL-7B and Qwen3-VL-8B, with average gains of +2.88 and +2.60 points, respectively, showing consistent gains across backbones. Most of the performance gain comes from the evidence-grounded targets, which outperform majority-vote targets by 2.43 points, while a learned Proposer adds a smaller but consistent 1.30-point gain over a frozen one (95% CI [0.80, 1.80]).",
+      "sortDate": "2026-12-25",
+      "sourceIds": {
+        "arxiv": "2612.29446",
+        "doi": "10.48550/arxiv.2612.29446",
+        "openAlex": null,
+        "semanticScholar": null,
+        "dblp": null
+      },
+      "includeInProfile": true,
+      "includeInCv": true,
+      "discoveredFrom": [
+        "arXiv",
+        "curated"
+      ]
+    },
+    {
       "id": "arxiv-2608.13309",
       "tag": "MICCAI 2026",
       "title": "How Good are Foundation Models in Longitudinal MRI Disease Progression Reasoning?",
@@ -316,13 +359,13 @@
     },
     {
       "id": "S2",
-      "tag": "arXiv 2026",
+      "tag": "WACV 2027",
       "title": "Ask, Solve, Generate: Self-Evolving Unified Multimodal Understanding and Generation via Self-Consistency Rewards",
       "authors": "Ritesh Thawkar, Shravan Venkatraman, Omkar Thawakar, Abdelrahman Shaker, Fahad Khan, Hisham Cholakkal, Salman Khan, Rao Muhammad Anwer",
-      "type": "Preprint",
-      "status": null,
+      "type": "Conference",
+      "status": "Accepted",
       "link": "https://arxiv.org/abs/2606.27376",
-      "linkLabel": "View Preprint",
+      "linkLabel": "View Paper",
       "resources": [
         {
           "label": "Project",
@@ -733,6 +776,11 @@
   ],
   "pinnedRepositories": [
     {
+      "name": "Grounded-Self-Evolving-Curriculum",
+      "description": "Official code and models for What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving LMMs (ICLR 2027).",
+      "url": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum"
+    },
+    {
       "name": "Ask-Solve-Generate",
       "description": "Official code for self-evolving unified multimodal understanding and generation via self-consistency rewards.",
       "url": "https://github.com/mbzuai-oryx/Ask-Solve-Generate"
@@ -751,11 +799,6 @@
       "name": "BookRAG",
       "description": "Book and document RAG workspace for retrieval-backed reading, search, and question answering.",
       "url": "https://github.com/riteshthawkar/BookRAG"
-    },
-    {
-      "name": "financegpt",
-      "description": "FastAPI and LangChain finance assistant with stock data, market tools, and conversational workflows.",
-      "url": "https://github.com/riteshthawkar/financegpt"
     },
     {
       "name": "adaptive-evidence-grounded-videoqa",

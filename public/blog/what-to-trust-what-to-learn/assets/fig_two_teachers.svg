@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 475" width="800" height="475" role="img">
+  <rect width="800" height="475" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="fog" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="paper" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="quarter" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECF5F0"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="half" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#E2F0EB"/>
+      <rect x="0" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="deep" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#144736"/>
+      <rect x="1" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="soft" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay_light" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="ash" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECEEE8"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8C948B" shape-rendering="crispEdges"/>
+    </pattern>
+    <marker id="arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#144736"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#A83E1B"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#2B3731"/>
+    </marker>
+  </defs>
+  <text x="0" y="18" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#144736" letter-spacing="0.7">FIGURE 6 · MECHANISM: BREAKING UNANIMOUS ERRORS, MENU SCALING &amp; COMPUTE</text>
+  <text x="0" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#111B17">Evidence fixes 36% of unanimous errors vs. 0% for agreement</text>
+  <text x="0" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="500" fill="#2B3731">44 unanimous errors with detector support (left), plus menu scaling and equal compute (right).</text>
+  <text x="0" y="104" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#111B17" letter-spacing="0.4">A · SAME 44 UNANIMOUS ERRORS, TWO TEACHERS</text>
+  <text x="0" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#A83E1B">Agreement training: 0% corrected</text>
+  <text x="0" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#2B3731">Repeats the shared wrong label 100% of the time</text>
+  <rect x="0" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="32" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="64" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="96" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="128" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="160" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="192" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="224" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="256" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="288" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="320" y="157" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="0" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="32" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="64" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="96" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="128" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="160" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="192" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="224" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="256" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="288" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="320" y="178" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="0" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="32" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="64" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="96" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="128" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="160" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="192" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="224" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="256" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="288" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="320" y="199" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="0" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="32" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="64" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="96" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="128" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="160" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="192" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="224" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="256" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="288" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <rect x="320" y="220" width="26" height="16" fill="url(#clay)" stroke="#A83E1B" stroke-width="0.8"/>
+  <text x="0" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#144736">Evidence training: 36% corrected (47 / 132)</text>
+  <text x="0" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#2B3731">Detector witnesses break the Solver’s false consensus</text>
+  <rect x="0" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="32" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="64" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="96" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="128" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="160" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="192" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="224" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="256" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="288" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="320" y="295" width="26" height="16" fill="#144736"/>
+  <rect x="0" y="316" width="26" height="16" fill="#144736"/>
+  <rect x="32" y="316" width="26" height="16" fill="#144736"/>
+  <rect x="64" y="316" width="26" height="16" fill="#144736"/>
+  <rect x="96" y="316" width="26" height="16" fill="#144736"/>
+  <rect x="128" y="316" width="26" height="16" fill="#144736"/>
+  <rect x="160" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="192" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="224" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="256" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="288" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="320" y="316" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="0" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="32" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="64" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="96" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="128" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="160" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="192" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="224" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="256" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="288" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="320" y="337" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="0" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="32" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="64" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="96" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="128" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="160" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="192" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="224" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="256" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="288" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <rect x="320" y="358" width="26" height="16" fill="#E6E8E1" stroke="#BFCFC8" stroke-width="0.7"/>
+  <line x1="378" y1="94" x2="378" y2="434" stroke="#BFCFC8" stroke-width="1.2"/>
+  <text x="404" y="104" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#111B17" letter-spacing="0.4">B · LARGER MENUS ENLARGE PROPOSER GAIN</text>
+  <text x="404" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111B17"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">N</tspan> = 3 candidates</text>
+  <text x="798" y="142" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="700" fill="#2B3731">82.36 → 84.61</text>
+  <rect x="404" y="149" width="310" height="13" fill="#EAECE6"/>
+  <rect x="404" y="149" width="121.5" height="13" fill="url(#half)"/>
+  <text x="534.5" y="160" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#144736">+2.21 pp</text>
+  <text x="404" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111B17"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">N</tspan> = 5 candidates</text>
+  <text x="798" y="186" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="700" fill="#2B3731">82.42 → 85.32</text>
+  <rect x="404" y="193" width="310" height="13" fill="#EAECE6"/>
+  <rect x="404" y="193" width="157.3" height="13" fill="url(#half)"/>
+  <text x="570.3" y="204" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#144736">+2.86 pp</text>
+  <text x="404" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111B17"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">N</tspan> = 7 candidates</text>
+  <text x="798" y="230" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="700" fill="#2B3731">82.27 → 85.75</text>
+  <rect x="404" y="237" width="310" height="13" fill="#EAECE6"/>
+  <rect x="404" y="237" width="189.2" height="13" fill="url(#deep)"/>
+  <text x="602.2" y="248" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#144736">+3.44 pp</text>
+  <line x1="404" y1="270" x2="800" y2="270" stroke="#E2E4D9" stroke-width="1.2"/>
+  <text x="404" y="290" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#111B17" letter-spacing="0.4">C · EQUAL WALL-CLOCK COMPUTE (11-BENCH AVG)</text>
+  <text x="404" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#111B17">Single-branch frozen (8k · 42.2 h)</text>
+  <rect x="404" y="328" width="308" height="13" fill="#EAECE6"/>
+  <rect x="404" y="328" width="150.7" height="13" fill="url(#ash)"/>
+  <text x="563.7" y="339" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#2B3731">77.26%</text>
+  <text x="404" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#111B17">Single-branch frozen (16k · 84.4 h)</text>
+  <rect x="404" y="370" width="308" height="13" fill="#EAECE6"/>
+  <rect x="404" y="370" width="158.0" height="13" fill="url(#ash)"/>
+  <text x="571.0" y="381" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#2B3731">77.37%</text>
+  <text x="404" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#111B17">Ours paired progress (8k · 85.6 h)</text>
+  <rect x="404" y="412" width="308" height="13" fill="#EAECE6"/>
+  <rect x="404" y="412" width="240.7" height="13" fill="#144736"/>
+  <text x="653.7" y="423" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.8" font-weight="700" fill="#144736">78.61%</text>
+  <text x="0" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3F4B45">Doubling frozen training to match wall-clock (84.4 h vs. 85.6 h) adds +0.11 pts, while paired progress stays +1.24 pts ahead.</text>
+</svg>

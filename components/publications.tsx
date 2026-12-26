@@ -1,6 +1,7 @@
 "use client"
 
 import { useMemo, useState } from "react"
+import Link from "next/link"
 import { ArrowUpRight, ChevronDown } from "lucide-react"
 
 import { profile, type Publication } from "@/lib/profile"
@@ -9,6 +10,14 @@ import { SectionHeading } from "./section-heading"
 
 const INITIAL_PUBLICATION_COUNT = 5
 const PUBLICATION_PAGE_SIZE = 5
+
+function getInternalPortfolioPath(href: string) {
+  const originPrefix = profile.links.portfolio.replace(/\/+$/, "")
+  if (href.startsWith(`${originPrefix}/`)) {
+    return href.slice(originPrefix.length)
+  }
+  return null
+}
 
 function highlightName(authors: string) {
   const parts = authors.split(profile.person.name)
@@ -54,18 +63,33 @@ function PublicationItem({ publication }: { publication: Publication }) {
 
           {publication.resources.length > 0 ? (
             <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-              {publication.resources.map((resource) => (
-                <a
-                  key={resource.href}
-                  href={resource.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground transition-colors hover:text-brand"
-                >
-                  {resource.label}
-                  <ArrowUpRight className="h-3 w-3" />
-                </a>
-              ))}
+              {publication.resources.map((resource) => {
+                const internalPath = getInternalPortfolioPath(resource.href)
+                if (internalPath) {
+                  return (
+                    <Link
+                      key={resource.href}
+                      href={internalPath}
+                      className="inline-flex items-center gap-1 text-xs font-medium text-brand transition-colors hover:underline"
+                    >
+                      {resource.label}
+                      <ArrowUpRight className="h-3 w-3" />
+                    </Link>
+                  )
+                }
+                return (
+                  <a
+                    key={resource.href}
+                    href={resource.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground transition-colors hover:text-brand"
+                  >
+                    {resource.label}
+                    <ArrowUpRight className="h-3 w-3" />
+                  </a>
+                )
+              })}
             </div>
           ) : null}
 

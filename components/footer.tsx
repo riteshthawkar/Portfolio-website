@@ -1,4 +1,6 @@
+import Link from "next/link"
 import {
+  BookOpen,
   FileText,
   Github,
   GraduationCap,
@@ -49,6 +51,13 @@ export function Footer() {
     <footer className="px-6 pb-8 pt-16 sm:pb-10 sm:pt-24">
       <div className="site-shell">
         <div className="flex flex-wrap gap-2">
+          <Link
+            href="/blog"
+            className="inline-flex min-h-9 items-center gap-2 border border-border px-3 py-2 text-xs font-medium text-muted-foreground transition-colors hover:border-brand hover:text-brand"
+          >
+            <BookOpen className="h-3.5 w-3.5" />
+            Blog
+          </Link>
           {contactLinks.map((link) => (
             <a
               key={link.label}

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 485" width="800" height="485" role="img">
+  <rect width="800" height="485" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="fog" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="paper" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="quarter" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECF5F0"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="half" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#E2F0EB"/>
+      <rect x="0" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="deep" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#144736"/>
+      <rect x="1" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="soft" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay_light" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="ash" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECEEE8"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8C948B" shape-rendering="crispEdges"/>
+    </pattern>
+    <marker id="arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#144736"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#A83E1B"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#2B3731"/>
+    </marker>
+  </defs>
+  <text x="0" y="18" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#144736" letter-spacing="0.7">FIGURE 1 · TWO FAILURE MODES VS. GROUNDED CURRICULUM</text>
+  <text x="0" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#111B17">Self-rewarding loops fail on both questions and answers</text>
+  <text x="0" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="500" fill="#2B3731">Deriving both question rewards and answer labels from the Solver reinforces invalid prompts and shared mistakes.</text>
+  <rect x="0" y="98" width="250" height="348" fill="#FFFFFF" stroke="#BFCFC8" stroke-width="1.2"/>
+  <rect x="0" y="98" width="250" height="54" fill="url(#clay_light)"/>
+  <line x1="0" y1="98" x2="250" y2="98" stroke="#A83E1B" stroke-width="3"/>
+  <text x="14" y="121" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#A83E1B" letter-spacing="0.5">PROPOSER BIAS</text>
+  <text x="14" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111B17">Entropy rewards bad prompts</text>
+  <rect x="275" y="98" width="250" height="348" fill="#FFFFFF" stroke="#BFCFC8" stroke-width="1.2"/>
+  <rect x="275" y="98" width="250" height="54" fill="url(#clay_light)"/>
+  <line x1="275" y1="98" x2="525" y2="98" stroke="#A83E1B" stroke-width="3"/>
+  <text x="289" y="121" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#A83E1B" letter-spacing="0.5">SOLVER BIAS</text>
+  <text x="289" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111B17">Unanimous consensus can fail</text>
+  <rect x="550" y="98" width="250" height="348" fill="#FFFFFF" stroke="#BFCFC8" stroke-width="1.2"/>
+  <rect x="550" y="98" width="250" height="54" fill="url(#quarter)"/>
+  <line x1="550" y1="98" x2="800" y2="98" stroke="#144736" stroke-width="3"/>
+  <text x="564" y="121" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#144736" letter-spacing="0.5">GROUNDED CURRICULUM</text>
+  <text x="564" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111B17">Separate trust from learning</text>
+  <text x="14" y="174" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#A83E1B" letter-spacing="0.3">INVALID · NO BOXES</text>
+  <text x="236" y="174" text-anchor="end" font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-size="12.5" font-weight="700" fill="#A83E1B"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">r</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700"> = 0.99</tspan></text>
+  <text x="14" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#111B17">“How many dots in left box?”</text>
+  <rect x="14" y="198" width="222" height="8" fill="#ECEEE8"/>
+  <rect x="14" y="198" width="219" height="8" fill="url(#clay)"/>
+  <text x="14" y="227" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#A83E1B" letter-spacing="0.3">AMBIGUOUS</text>
+  <text x="236" y="227" text-anchor="end" font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-size="12.5" font-weight="700" fill="#A83E1B"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">r</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700"> = 0.99</tspan></text>
+  <text x="14" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#111B17">“Same color as the circle?”</text>
+  <rect x="14" y="251" width="222" height="8" fill="#ECEEE8"/>
+  <rect x="14" y="251" width="219" height="8" fill="url(#clay)"/>
+  <text x="14" y="280" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#144736" letter-spacing="0.3">VALID · HARD</text>
+  <text x="236" y="280" text-anchor="end" font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-size="12.5" font-weight="700" fill="#144736"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">r</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700"> = 0.91</tspan></text>
+  <text x="14" y="297" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#111B17">“How many red circles?”</text>
+  <rect x="14" y="304" width="222" height="8" fill="#ECEEE8"/>
+  <rect x="14" y="304" width="202" height="8" fill="url(#half)"/>
+  <text x="14" y="333" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#4C7D68" letter-spacing="0.3">VALID · EASY</text>
+  <text x="236" y="333" text-anchor="end" font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-size="12.5" font-weight="700" fill="#4C7D68"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">r</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700"> = 0.04</tspan></text>
+  <text x="14" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#111B17">“Dots in the left box?”</text>
+  <rect x="14" y="357" width="222" height="8" fill="#ECEEE8"/>
+  <rect x="14" y="357" width="8" height="8" fill="url(#quarter)"/>
+  <rect x="14" y="390" width="222" height="44" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1"/>
+  <text x="24" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#A83E1B">Invalid prompts: 20.8% → 36.5%</text>
+  <text x="24" y="426" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#2B3731">5-draw entropy pays invalid 5.5×</text>
+  <text x="289" y="174" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#2B3731" letter-spacing="0.3">5 SAMPLED SOLVER DRAWS</text>
+  <rect x="289" y="184" width="41" height="30" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1.2"/>
+  <text x="309.5" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Wolf</text>
+  <rect x="334" y="184" width="41" height="30" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1.2"/>
+  <text x="354.5" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Wolf</text>
+  <rect x="379" y="184" width="41" height="30" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1.2"/>
+  <text x="399.5" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Wolf</text>
+  <rect x="424" y="184" width="41" height="30" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1.2"/>
+  <text x="444.5" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Wolf</text>
+  <rect x="469" y="184" width="41" height="30" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1.2"/>
+  <text x="489.5" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Wolf</text>
+  <line x1="400" y1="215" x2="400" y2="236" stroke="#A83E1B" stroke-width="1.6" marker-end="url(#arr-t)"/>
+  <rect x="289" y="240" width="222" height="52" fill="url(#clay)" stroke="#A83E1B" stroke-width="1.2"/>
+  <rect x="295" y="246" width="210" height="40" fill="#FFFFFF" fill-opacity="0.96"/>
+  <text x="400" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#A83E1B">5/5 Unanimous → “Wolf” ✗</text>
+  <text x="400" y="280" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#2B3731">Vote confidence: 100% · <tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">AUC = 0.50</tspan></text>
+  <text x="289" y="316" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10.2" font-weight="700" fill="#2B3731" letter-spacing="0.2">WRONG MAJORITIES 5/5 (POPE 32B)</text>
+  <rect x="289.0" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="311.4" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="333.8" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="356.2" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="378.6" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="401.0" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="423.4" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="445.8" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="468.2" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="490.6" y="325" width="18" height="15" fill="#A83E1B"/>
+  <rect x="289.0" y="345" width="18" height="15" fill="#A83E1B"/>
+  <rect x="311.4" y="345" width="18" height="15" fill="#A83E1B"/>
+  <rect x="333.8" y="345" width="18" height="15" fill="#A83E1B"/>
+  <rect x="356.2" y="345" width="18" height="15" fill="#A83E1B"/>
+  <rect x="378.6" y="345" width="18" height="15" fill="#A83E1B"/>
+  <rect x="401.0" y="345" width="18" height="15" fill="#E4E6DF"/>
+  <rect x="423.4" y="345" width="18" height="15" fill="#E4E6DF"/>
+  <rect x="445.8" y="345" width="18" height="15" fill="#E4E6DF"/>
+  <rect x="468.2" y="345" width="18" height="15" fill="#E4E6DF"/>
+  <rect x="490.6" y="345" width="18" height="15" fill="#E4E6DF"/>
+  <rect x="289" y="390" width="222" height="44" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1"/>
+  <text x="299" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#A83E1B">14.5% to 76.7% unanimous</text>
+  <text x="299" y="426" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#2B3731">Vote filters cannot separate errors</text>
+  <rect x="564" y="166" width="222" height="64" fill="url(#quarter)" stroke="#144736" stroke-width="1.2"/>
+  <text x="574" y="184" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#144736" letter-spacing="0.2">WHAT TO TRUST · SOLVER TARGET</text>
+  <text x="574" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#111B17">Frozen RT-DETRv2 checks boxes</text>
+  <text x="574" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#144736">Supported set <tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">W</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">(</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">I</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">, </tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">q</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">)</tspan> <tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">= {dog}</tspan></text>
+  <line x1="675" y1="230" x2="675" y2="241" stroke="#144736" stroke-width="1.6" marker-end="url(#arr-g)"/>
+  <rect x="564" y="242" width="222" height="64" fill="url(#paper)" stroke="#23684B" stroke-width="1.2"/>
+  <text x="574" y="260" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#23684B" letter-spacing="0.2">WHAT TO LEARN · PROPOSER CREDIT</text>
+  <text x="574" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#111B17">Matched Solver trials (64 probes)</text>
+  <text x="574" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#23684B">Credit <tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700">Δ = </tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">U</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-size="76%" baseline-shift="sub" font-weight="700">0</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-weight="700"> − </tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">U</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="normal" font-size="76%" baseline-shift="sub" font-weight="700">1</tspan> · Coin <tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', Georgia, serif" font-style="italic" font-weight="700">c</tspan></text>
+  <line x1="675" y1="306" x2="675" y2="317" stroke="#144736" stroke-width="1.6" marker-end="url(#arr-g)"/>
+  <rect x="564" y="318" width="222" height="64" fill="#ECF5F0" stroke="#144736" stroke-width="1.2"/>
+  <text x="574" y="336" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#144736" letter-spacing="0.2">TEST-TIME INFERENCE</text>
+  <text x="574" y="355" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#111B17">Solver runs alone from image</text>
+  <text x="574" y="372" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#144736">0 QA labels · 0 teacher · 0 detector</text>
+  <rect x="564" y="390" width="222" height="44" fill="#E2F0EB" stroke="#144736" stroke-width="1.2"/>
+  <text x="574" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#144736">+3.03 avg across 11 benchmarks</text>
+  <text x="574" y="426" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#2B3731">Qwen3.5-9B: 75.58% → 78.61%</text>
+  <text x="0" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3F4B45">Sources: Table S2 (7 checkpoints on POPE &amp; HallusionBench), Table S3 (24 synthetic scenes), Table 1 (11-benchmark suite).</text>
+</svg>

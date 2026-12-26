@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="fog" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="paper" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#8FB89E" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="quarter" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECF5F0"/>
+      <rect x="0" y="0" width="1" height="1" fill="#4C7D68" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="half" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#E2F0EB"/>
+      <rect x="0" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="deep" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#144736"/>
+      <rect x="1" y="0" width="1" height="1" fill="#23684B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="soft" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+      <rect x="2" y="2" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+      <rect x="1" y="1" width="1" height="1" fill="#A83E1B" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="clay_light" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#FCE9DD"/>
+      <rect x="0" y="0" width="1" height="1" fill="#DC7E52" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="ash" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#ECEEE8"/>
+      <rect x="0" y="0" width="1" height="1" fill="#8C948B" shape-rendering="crispEdges"/>
+    </pattern>
+    <marker id="arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#144736"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#A83E1B"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#2B3731"/>
+    </marker>
+  </defs>
+  <text x="0" y="18" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#144736" letter-spacing="0.7">FIGURE 5 · IN-DOMAIN LEARNING CURVES (8,000 SOLVER UPDATES)</text>
+  <text x="0" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#111B17">Agreement stalls near 72%, while evidence climbs to 84.6%</text>
+  <text x="0" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="500" fill="#2B3731">Qwen3.5-9B accuracy (%) on 1,839 held-out spatial questions scored against COCO annotations (3-seed mean).</text>
+  <line x1="50" y1="420.0" x2="550" y2="420.0" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="42" y="424.0" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">68%</text>
+  <line x1="50" y1="351.6" x2="550" y2="351.6" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="42" y="355.6" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">72%</text>
+  <line x1="50" y1="283.1" x2="550" y2="283.1" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="42" y="287.1" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">76%</text>
+  <line x1="50" y1="214.7" x2="550" y2="214.7" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="42" y="218.7" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">80%</text>
+  <line x1="50" y1="146.2" x2="550" y2="146.2" stroke="#E2E4D9" stroke-width="1"/>
+  <text x="42" y="150.2" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">84%</text>
+  <line x1="50" y1="388.9" x2="550" y2="388.9" stroke="#3F4B45" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <line x1="50" y1="420" x2="550" y2="420" stroke="#BFCFC8" stroke-width="1.4"/>
+  <text x="50.0" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">0</text>
+  <text x="121.4" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">128</text>
+  <text x="192.9" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">256</text>
+  <text x="264.3" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">500</text>
+  <text x="335.7" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">1k</text>
+  <text x="407.1" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">2.5k</text>
+  <text x="478.6" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">5k</text>
+  <text x="550.0" y="440" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2B3731">8k</text>
+  <text x="300.0" y="462" text-anchor="middle" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="700" fill="#111B17" letter-spacing="0.4">COMMITTED SOLVER UPDATES</text>
+  <polygon points="50.0,388.9 121.4,281.9 192.9,226.6 264.3,201.1 335.7,184.4 407.1,176.7 478.6,144.7 550.0,135.4 550.0,388.9 50.0,388.9" fill="url(#fog)"/>
+  <polyline points="50.0,388.9 121.4,368.7 192.9,358.4 264.3,351.6 335.7,348.1 407.1,346.9 478.6,345.4 550.0,344.5" fill="none" stroke="#A83E1B" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="50.0" cy="388.9" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="121.4" cy="368.7" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="192.9" cy="358.4" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="264.3" cy="351.6" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="335.7" cy="348.1" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="407.1" cy="346.9" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="478.6" cy="345.4" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <circle cx="550.0" cy="344.5" r="4" fill="#FFFFFF" stroke="#A83E1B" stroke-width="2"/>
+  <polyline points="50.0,388.9 121.4,291.5 192.9,245.3 264.3,228.9 335.7,222.4 407.1,223.6 478.6,204.2 550.0,199.3" fill="none" stroke="#637269" stroke-width="2.1" stroke-dasharray="3 3"/>
+  <circle cx="50.0" cy="388.9" r="3.4" fill="#637269"/>
+  <circle cx="121.4" cy="291.5" r="3.4" fill="#637269"/>
+  <circle cx="192.9" cy="245.3" r="3.4" fill="#637269"/>
+  <circle cx="264.3" cy="228.9" r="3.4" fill="#637269"/>
+  <circle cx="335.7" cy="222.4" r="3.4" fill="#637269"/>
+  <circle cx="407.1" cy="223.6" r="3.4" fill="#637269"/>
+  <circle cx="478.6" cy="204.2" r="3.4" fill="#637269"/>
+  <circle cx="550.0" cy="199.3" r="3.4" fill="#637269"/>
+  <polyline points="50.0,388.9 121.4,289.3 192.9,239.3 264.3,219.5 335.7,209.2 407.1,208.7 478.6,183.5 550.0,175.5" fill="none" stroke="#4C7D68" stroke-width="2.4"/>
+  <circle cx="50.0" cy="388.9" r="3.4" fill="#4C7D68"/>
+  <circle cx="121.4" cy="289.3" r="3.4" fill="#4C7D68"/>
+  <circle cx="192.9" cy="239.3" r="3.4" fill="#4C7D68"/>
+  <circle cx="264.3" cy="219.5" r="3.4" fill="#4C7D68"/>
+  <circle cx="335.7" cy="209.2" r="3.4" fill="#4C7D68"/>
+  <circle cx="407.1" cy="208.7" r="3.4" fill="#4C7D68"/>
+  <circle cx="478.6" cy="183.5" r="3.4" fill="#4C7D68"/>
+  <circle cx="550.0" cy="175.5" r="3.4" fill="#4C7D68"/>
+  <polyline points="50.0,388.9 121.4,281.9 192.9,226.6 264.3,201.1 335.7,184.4 407.1,176.7 478.6,144.7 550.0,135.4" fill="none" stroke="#144736" stroke-width="3.1"/>
+  <rect x="46.4" y="385.3" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="117.8" y="278.3" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="189.3" y="223.0" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="260.7" y="197.5" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="332.1" y="180.8" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="403.5" y="173.1" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="475.0" y="141.1" width="7.2" height="7.2" fill="#144736"/>
+  <rect x="546.4" y="131.8" width="7.2" height="7.2" fill="#144736"/>
+  <text x="560" y="139.4" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#144736">84.63%  Ours (Evidence + Progress)</text>
+  <text x="560" y="179.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#23684B">82.29%  Evidence + Frozen</text>
+  <text x="560" y="209.3" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#2B3731">80.90%  Evidence + Entropy</text>
+  <text x="560" y="348.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#A83E1B">72.41%  Agreement + Progress</text>
+  <text x="560" y="397.9" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#2B3731">69.82%  Base model</text>
+  <line x1="335.7" y1="342.1" x2="335.7" y2="312.1" stroke="#A83E1B" stroke-width="1.3" stroke-dasharray="2 2"/>
+  <rect x="229.7" y="288.1" width="212" height="25" fill="#FCE9DD" stroke="#A83E1B" stroke-width="1"/>
+  <text x="335.7" y="305.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A83E1B">Agreement stalls after 500 updates</text>
+  <line x1="514.3" y1="141.1" x2="514.3" y2="178.7" stroke="#144736" stroke-width="1.5"/>
+  <line x1="392.9" y1="129.1" x2="514.3" y2="159.9" stroke="#144736" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <rect x="200.0" y="110.3" width="192" height="25" fill="#E2F0EB" stroke="#144736" stroke-width="1"/>
+  <text x="296.0" y="126.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#144736">+2.30 paired over Frozen</text>
+  <text x="0" y="488" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3F4B45">Table S5: Entropy credit stays below a frozen Proposer at every checkpoint, while evidence + progress climbs monotonically.</text>
+</svg>
